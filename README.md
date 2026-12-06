@@ -1,4 +1,3 @@
-
 Assignment - Metrica, revizuirea și analiza statică
 
 
